@@ -22,14 +22,16 @@ I'm an integrated M.S./Ph.D. student at the Motion Control Lab, DGIST (advisor: 
 | Project | What it shows |
 |---|---|
 | [**SO(3)-HCS three-axis gimbal LOS stabilization**](https://github.com/yhun1995/so3-hcs-gimbal-los) | Coordinate-compatible dual-layer DOB cascade control. On hardware, **74–90 % lower** LOS error in multi-axis tracking and **43–84 % lower** under vehicle base motion than PID, ADRC and orientation DOB. *Mechatronics*, under review |
-| [**DOB-based gimbal stabilization (single and two axis)**](https://github.com/yhun1995/gimbal-dob-stabilization) | Outer-DOB and multisensor dual-layered DOB controllers. Indoor and off-road validation, with Hanwha Defense. *ICCAS 2022* |
+| [**DOB-based gimbal stabilization (single and two axis)**](https://github.com/yhun1995/gimbal-dob-stabilization) | Outer-DOB and multisensor dual-layered DOB controllers. Indoor and off-road validation, with Hanwha Defense. *IJCAS 2025 · IJCAS 2024 · ICCAS 2022* |
 | [**Three-wheel vehicle side-slip estimation**](https://github.com/yhun1995/three-wheel-sideslip-estimation) | RLS and force-observer estimation of the side-slip angle from on-board sensors, validated with CarSim and field data. *IEEE INDIN 2020* |
 
 ## 📄 Publications
 
 1. **Y. H. Chung**, S. Oh, "Coordinate-Compatible SO(3)-Hybrid Coordinate System Cascade Control for Line-of-Sight Stabilization of Moving-Base Three-Axis Gimbals," submitted to *Mechatronics*, 2026 (under review).
-2. **Y. H. Chung**, D. Lee, S. Oh, "Base Disturbance Rejection Controller with Outer-DOB of Floating Base Single-axis Gimbal," *2022 22nd International Conference on Control, Automation and Systems (ICCAS)*, Busan, Korea, 2022.
-3. **Y. H. Chung**, J. H. Choi, S. Oh, "Side-Slip Angle Estimation and Control Strategy using Steering Moment in Three-wheel Vehicle," *2020 IEEE 18th International Conference on Industrial Informatics (INDIN)*, 2020.
+2. **Y. H. Chung**, D. Lee, H. Lee, S. Oh, "[Enhanced 2-axis Gimbal Stabilization Control via a Hybrid Coordinate System Approach With Disturbance Observer](https://doi.org/10.1007/s12555-025-0605-5)," *International Journal of Control, Automation and Systems*, vol. 23, no. 11, pp. 3248–3256, 2025.
+3. Y. K. Yoon, D. H. Lee, **Y. H. Chung**, S. Oh, "[Study on the Development of Yaw Stabilization Control Technique for Heavy Weight 2-axis Gimbal](https://doi.org/10.1007/s12555-023-0916-3)," *International Journal of Control, Automation and Systems*, vol. 22, no. 12, pp. 3673–3683, 2024.
+4. **Y. H. Chung**, D. Lee, S. Oh, "Base Disturbance Rejection Controller with Outer-DOB of Floating Base Single-axis Gimbal," *2022 22nd International Conference on Control, Automation and Systems (ICCAS)*, Busan, Korea, 2022.
+5. **Y. H. Chung**, J. H. Choi, S. Oh, "Side-Slip Angle Estimation and Control Strategy using Steering Moment in Three-wheel Vehicle," *2020 IEEE 18th International Conference on Industrial Informatics (INDIN)*, 2020.
 
 ## 🛠️ Tools
 
