@@ -33,16 +33,16 @@ I'm an integrated M.S./Ph.D. student at the Motion Control Lab, DGIST (advisor: 
 
 ## 🛠️ Tools
 
-![MATLAB](https://img.shields.io/badge/MATLAB%2FSimulink-0076A8?logo=mathworks&logoColor=white)
-![Simscape](https://img.shields.io/badge/Simscape%20Multibody-0076A8)
-![LabVIEW](https://img.shields.io/badge/LabVIEW-FFDB00?logoColor=black)
-![NI](https://img.shields.io/badge/NI%20myRIO%20%2F%20cRIO-444444)
-![CarSim](https://img.shields.io/badge/CarSim-2E7D32)
-![STM32](https://img.shields.io/badge/STM32-03234B?logo=stmicroelectronics&logoColor=white)
-![TI C2000 DSP](https://img.shields.io/badge/TI%20C2000%20DSP-CC0000?logo=texasinstruments&logoColor=white)
-![MuJoCo](https://img.shields.io/badge/MuJoCo-4B5563)
-![SolidWorks](https://img.shields.io/badge/SolidWorks-D52B1E)
-![LaTeX](https://img.shields.io/badge/LaTeX-008080?logo=latex&logoColor=white)
+[![MATLAB](https://img.shields.io/badge/MATLAB%2FSimulink-0076A8?logo=mathworks&logoColor=white)](https://www.mathworks.com/products/simulink.html)
+[![Simscape](https://img.shields.io/badge/Simscape%20Multibody-0076A8)](https://www.mathworks.com/products/simscape-multibody.html)
+[![LabVIEW](https://img.shields.io/badge/LabVIEW-FFDB00?logoColor=black)](https://www.ni.com/en/shop/labview.html)
+[![NI](https://img.shields.io/badge/NI%20myRIO%20%2F%20cRIO-444444)](https://www.ni.com/en/shop/compactrio.html)
+[![CarSim](https://img.shields.io/badge/CarSim-2E7D32)](https://www.carsim.com/)
+[![STM32](https://img.shields.io/badge/STM32-03234B?logo=stmicroelectronics&logoColor=white)](https://www.st.com/en/microcontrollers-microprocessors/stm32-32-bit-arm-cortex-mcus.html)
+[![TI C2000 DSP](https://img.shields.io/badge/TI%20C2000%20DSP-CC0000?logo=texasinstruments&logoColor=white)](https://www.ti.com/microcontrollers-mcus-processors/c2000-real-time-control-mcus/overview.html)
+[![MuJoCo](https://img.shields.io/badge/MuJoCo-4B5563)](https://mujoco.org/)
+[![SolidWorks](https://img.shields.io/badge/SolidWorks-D52B1E)](https://www.solidworks.com/)
+[![LaTeX](https://img.shields.io/badge/LaTeX-008080?logo=latex&logoColor=white)](https://www.latex-project.org/)
 
 **Hardware I work with:** BLDC and geared servo motors, incremental encoders, MEMS gyros (ADXRS620), torque sensors, Elmo drives, motion platforms for base-disturbance tests
 
