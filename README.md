@@ -5,7 +5,7 @@
 I'm an integrated M.S./Ph.D. student at the Motion Control Lab, DGIST (advisor: Prof. Sehoon Oh). My research is about keeping things steady when the base they sit on keeps moving: gimbals on vehicles, sensors on mobile robots and, next, manipulators on moving platforms. I design robust controllers around disturbance observers (DOB), analyze them, and validate them in hardware experiments.
 
 [![Email](https://img.shields.io/badge/Email-yhun1995%40dgist.ac.kr-informational?logo=gmail)](mailto:yhun1995@dgist.ac.kr)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Young%20Hun%20Chung-blue?logo=linkedin)](https://www.linkedin.com/in/YOUR-LINKEDIN-ID)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Young%20Hun%20Chung-blue?logo=linkedin)](https://www.linkedin.com/in/%EC%98%81%ED%9B%88-%EC%A0%95-6542ba328/)
 
 ---
 
