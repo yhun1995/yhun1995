@@ -23,7 +23,7 @@ I'm an integrated M.S./Ph.D. student at the Motion Control Lab, DGIST (advisor: 
 |---|---|
 | [**SO(3)-HCS three-axis gimbal LOS stabilization**](https://github.com/yhun1995/so3-hcs-gimbal-los) | Coordinate-compatible dual-layer DOB cascade control. On hardware, **74–90 % lower** LOS error in multi-axis tracking and **43–84 % lower** under vehicle base motion than PID, ADRC and orientation DOB. *Mechatronics*, under review |
 | [**DOB-based gimbal stabilization (single and two axis)**](https://github.com/yhun1995/gimbal-dob-stabilization) | Outer-DOB and multisensor dual-layered DOB controllers. Indoor and off-road validation, with Hanwha Defense. *IJCAS 2025 · IJCAS 2024 · ICCAS 2022* |
-| [**Three-wheel vehicle side-slip estimation**](https://github.com/yhun1995/three-wheel-sideslip-estimation) | RLS and force-observer estimation of the side-slip angle from on-board sensors, validated with CarSim and field data. *IEEE INDIN 2020* |
+| [**Three-wheel vehicle side-slip estimation**](https://github.com/yhun1995/three-wheel-sideslip-estimation) | RLS and force-observer estimation of the side-slip angle from on-board sensors, validated with CarSim and field data; started on a sweeping robot for robotic curling. *IEEE INDIN 2020 · IECON 2019* |
 | [**Joystick electric wheelchair motion control**](https://doi.org/10.1016/j.mechatronics.2019.03.005) | Locomotion-mode control of an off-the-shelf powered wheelchair without wheel encoders: Hall-sensor and accelerometer fusion with a kinematic Kalman filter, plus a yaw moment observer on a TI C2000 DSP board. On an uneven road, the yaw-rate RMS error fell from 8.56 to 0.85. *Mechatronics 2019* |
 
 ## 📄 Publications
@@ -34,6 +34,7 @@ I'm an integrated M.S./Ph.D. student at the Motion Control Lab, DGIST (advisor: 
 4. **Y. H. Chung**, D. Lee, S. Oh, "Base Disturbance Rejection Controller with Outer-DOB of Floating Base Single-axis Gimbal," *2022 22nd International Conference on Control, Automation and Systems (ICCAS)*, Busan, Korea, 2022.
 5. **Y. H. Chung**, J. H. Choi, S. Oh, "Side-Slip Angle Estimation and Control Strategy using Steering Moment in Three-wheel Vehicle," *2020 IEEE 18th International Conference on Industrial Informatics (INDIN)*, 2020.
 6. J. H. Choi, **Y. Chung**, S. Oh, "[Motion control of joystick interfaced electric wheelchair for improvement of safety and riding comfort](https://doi.org/10.1016/j.mechatronics.2019.03.005)," *Mechatronics*, vol. 59, pp. 104–114, 2019.
+7. J. H. Choi, **Y. Chung**, K. Nam, S. Oh, "[Side-Slip Angle Estimation using One-Caster Steering Moment of the Sweeping Robot for Curling](https://doi.org/10.1109/IECON.2019.8927506)," *IECON 2019 – 45th Annual Conference of the IEEE Industrial Electronics Society*, Lisbon, Portugal, pp. 5419–5424, 2019.
 
 ## 🛠️ Tools
 
