@@ -38,6 +38,9 @@ I'm an integrated M.S./Ph.D. student at the Motion Control Lab, DGIST (advisor: 
 ![LabVIEW](https://img.shields.io/badge/LabVIEW-FFDB00?logoColor=black)
 ![NI](https://img.shields.io/badge/NI%20myRIO%20%2F%20cRIO-444444)
 ![CarSim](https://img.shields.io/badge/CarSim-2E7D32)
+![STM32](https://img.shields.io/badge/STM32-03234B?logo=stmicroelectronics&logoColor=white)
+![TI C2000 DSP](https://img.shields.io/badge/TI%20C2000%20DSP-CC0000?logo=texasinstruments&logoColor=white)
+![MuJoCo](https://img.shields.io/badge/MuJoCo-4B5563)
 ![SolidWorks](https://img.shields.io/badge/SolidWorks-D52B1E)
 ![LaTeX](https://img.shields.io/badge/LaTeX-008080?logo=latex&logoColor=white)
 
