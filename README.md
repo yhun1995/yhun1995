@@ -1,16 +1,49 @@
-## Hi there 👋
+# Hi, I'm Young Hun Chung 👋
 
-<!--
-**yhun1995/yhun1995** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Robotics control researcher · Disturbance observers · Gimbal / inertially stabilized platforms · Mobile robots**
 
-Here are some ideas to get you started:
+I'm an integrated M.S./Ph.D. student at the Motion Control Lab, DGIST (advisor: Prof. Sehoon Oh). My research is about keeping things steady when the base they sit on keeps moving: gimbals on vehicles, sensors on mobile robots and, next, manipulators on moving platforms. I design robust controllers around disturbance observers (DOB), analyze them, and validate them in hardware experiments.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[![Email](https://img.shields.io/badge/Email-yhun1995%40dgist.ac.kr-informational?logo=gmail)](mailto:yhun1995@dgist.ac.kr)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Young%20Hun%20Chung-blue?logo=linkedin)](https://www.linkedin.com/in/YOUR-LINKEDIN-ID)
+
+---
+
+## 🔬 Research interests
+
+- **Robust motion control:** disturbance observers, cascade and multi-loop control, ADRC, sliding-mode control
+- **Moving-base stabilization:** line-of-sight (LOS) control of gimbals and inertially stabilized platforms (ISP)
+- **Geometric control:** attitude control on SO(3) without representation singularities
+- **Vehicle and mobile-robot dynamics:** side-slip estimation, lateral stability
+- **Stability analysis:** ISS and cascade analysis that gives explicit error bounds
+
+## 📌 Featured projects
+
+| Project | What it shows |
+|---|---|
+| [**SO(3)-HCS three-axis gimbal LOS stabilization**](https://github.com/yhun1995/so3-hcs-gimbal-los) | Coordinate-compatible dual-layer DOB cascade control. On hardware, **74–90 % lower** LOS error in multi-axis tracking and **43–84 % lower** under vehicle base motion than PID, ADRC and orientation DOB. *Mechatronics*, under review |
+| [**DOB-based gimbal stabilization (single and two axis)**](https://github.com/yhun1995/gimbal-dob-stabilization) | Outer-DOB and multisensor dual-layered DOB controllers. Indoor and off-road validation, with Hanwha Defense. *ICCAS 2022* |
+| [**Three-wheel vehicle side-slip estimation**](https://github.com/yhun1995/three-wheel-sideslip-estimation) | RLS and force-observer estimation of the side-slip angle from on-board sensors, validated with CarSim and field data. *IEEE INDIN 2020* |
+
+## 📄 Publications
+
+1. **Y. H. Chung**, S. Oh, "Coordinate-Compatible SO(3)-Hybrid Coordinate System Cascade Control for Line-of-Sight Stabilization of Moving-Base Three-Axis Gimbals," submitted to *Mechatronics*, 2026 (under review).
+2. **Y. H. Chung**, D. Lee, S. Oh, "Base Disturbance Rejection Controller with Outer-DOB of Floating Base Single-axis Gimbal," *2022 22nd International Conference on Control, Automation and Systems (ICCAS)*, Busan, Korea, 2022.
+3. **Y. H. Chung**, J. H. Choi, S. Oh, "Side-Slip Angle Estimation and Control Strategy using Steering Moment in Three-wheel Vehicle," *2020 IEEE 18th International Conference on Industrial Informatics (INDIN)*, 2020.
+
+## 🛠️ Tools
+
+![MATLAB](https://img.shields.io/badge/MATLAB%2FSimulink-0076A8?logo=mathworks&logoColor=white)
+![Simscape](https://img.shields.io/badge/Simscape%20Multibody-0076A8)
+![LabVIEW](https://img.shields.io/badge/LabVIEW-FFDB00?logoColor=black)
+![NI](https://img.shields.io/badge/NI%20myRIO%20%2F%20cRIO-444444)
+![CarSim](https://img.shields.io/badge/CarSim-2E7D32)
+![SolidWorks](https://img.shields.io/badge/SolidWorks-D52B1E)
+![LaTeX](https://img.shields.io/badge/LaTeX-008080?logo=latex&logoColor=white)
+
+**Hardware I work with:** BLDC and geared servo motors, incremental encoders, MEMS gyros (ADXRS620), torque sensors, Elmo drives, motion platforms for base-disturbance tests
+
+## 🎓 Education
+
+- **DGIST**, Department of Robotics and Mechatronics Engineering — Integrated M.S./Ph.D. program, Motion Control Lab (YYYY – present)
+- **Pusan National University** — B.S. in Mechanical Engineering (2018)
