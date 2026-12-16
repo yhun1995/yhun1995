@@ -45,5 +45,5 @@ I'm an integrated M.S./Ph.D. student at the Motion Control Lab, DGIST (advisor: 
 
 ## 🎓 Education
 
-- **DGIST**, Department of Robotics and Mechatronics Engineering — Integrated M.S./Ph.D. program, Motion Control Lab (YYYY – present)
+- **DGIST**, Department of Robotics and Mechatronics Engineering — Integrated M.S./Ph.D. program, Motion Control Lab (2018 – present)
 - **Pusan National University** — B.S. in Mechanical Engineering (2018)
